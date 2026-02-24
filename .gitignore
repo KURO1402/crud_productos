@@ -1,0 +1,35 @@
+# --- Configuración General ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# --- BACKEND ---
+# Ignora dependencias de Node.js, Python o Go según uses
+backend/node_modules/
+backend/dist/
+backend/build/
+backend/.env
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+
+# --- FRONTEND ---
+# Común para React, Vue, Angular o Next.js
+frontend-productos/node_modules/
+frontend-productos/dist/
+frontend-productos/build/
+frontend-productos/.env
+frontend-productos/.next/
+frontend-productos/out/
+
+# Ignora archivos de cobertura de tests
+frontend-productos/coverage/
+
+# --- ARCHIVOS SENSIBLES (Raíz y subcarpetas) ---
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
